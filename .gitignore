@@ -1,0 +1,16 @@
+# personal footage & derived data — NEVER commit
+data/
+thumbs/
+rawthumbs/
+exports/
+incoming/
+*.MP4
+*.mp4
+
+# env & models (regenerable)
+venv/
+*.pt
+__pycache__/
+*.pyc
+*.log
+.DS_Store

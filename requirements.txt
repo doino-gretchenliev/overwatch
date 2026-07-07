@@ -1,0 +1,5 @@
+ultralytics
+opencv-python-headless
+imageio-ffmpeg
+fastapi
+uvicorn[standard]
